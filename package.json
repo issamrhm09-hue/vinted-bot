@@ -1,0 +1,14 @@
+{
+  "name": "vinted-sniper-bot",
+  "version": "1.0.0",
+  "description": "Bot de sniping automatique Vinted avec notifications Telegram",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1"
+  }
+}
